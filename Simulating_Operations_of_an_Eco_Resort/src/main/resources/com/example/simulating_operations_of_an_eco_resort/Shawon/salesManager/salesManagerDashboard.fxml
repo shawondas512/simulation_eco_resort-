@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_an_eco_resort.Shawon.salesManager.SalesManagerDashboardController">
+   <children>
+      <Label layoutX="67.0" layoutY="7.0" prefHeight="36.0" prefWidth="451.0" text="Sales Manager Manager">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Button layoutX="11.0" layoutY="67.0" mnemonicParsing="false" onAction="#manageguestbookingButton" prefHeight="36.0" prefWidth="201.0" text="Manage Guest Bookings" />
+      <Button layoutX="11.0" layoutY="113.0" mnemonicParsing="false" onAction="#customerInquriesbutton" prefHeight="36.0" prefWidth="201.0" text="Customer Inquiries" />
+      <Button layoutX="11.0" layoutY="164.0" mnemonicParsing="false" onAction="#viewsalesButton" prefHeight="36.0" prefWidth="201.0" text="View Sales Reports" />
+      <Button layoutX="11.0" layoutY="211.0" mnemonicParsing="false" onAction="#bookingRequestbutton" prefHeight="36.0" prefWidth="201.0" text="Booking Request" />
+      <Button layoutX="248.0" layoutY="67.0" mnemonicParsing="false" onAction="#MarketingLeadButton" prefHeight="36.0" prefWidth="201.0" text="Marketing Lead" />
+      <Button layoutX="248.0" layoutY="211.0" mnemonicParsing="false" onAction="#guestButton" prefHeight="36.0" prefWidth="201.0" text="Guest Info" />
+      <Button layoutX="248.0" layoutY="164.0" mnemonicParsing="false" onAction="#guestmanagebutton" prefHeight="36.0" prefWidth="201.0" text="Guest Management System" />
+      <Button layoutX="248.0" layoutY="120.0" mnemonicParsing="false" onAction="#bookingplatfromButton" prefHeight="36.0" prefWidth="201.0" text="Booking Platform" />
+   </children>
+</AnchorPane>

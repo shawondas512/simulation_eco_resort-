@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_an_eco_resort.Shawon.marketingManager.AddEcoInfluencerController">
+   <children>
+      <Label layoutX="172.0" layoutY="6.0" prefHeight="36.0" prefWidth="212.0" text="Add Eco-Influencer">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="14.0" layoutY="57.0" prefHeight="25.0" prefWidth="105.0" text="Name" />
+      <TextField fx:id="nameTextfield" layoutX="129.0" layoutY="57.0" />
+      <Label layoutX="14.0" layoutY="97.0" prefHeight="25.0" prefWidth="105.0" text="Mobile Number" />
+      <TextField fx:id="mobileTextField" layoutX="129.0" layoutY="97.0" />
+      <Label layoutX="321.0" layoutY="57.0" prefHeight="25.0" prefWidth="105.0" text="Address" />
+      <TextField fx:id="addressTextfield" layoutX="436.0" layoutY="57.0" />
+      <Label layoutX="318.0" layoutY="89.0" prefHeight="25.0" prefWidth="105.0" text="Platform" />
+      <ComboBox fx:id="platfromCombobox" layoutX="436.0" layoutY="97.0" prefWidth="150.0" />
+      <Button layoutX="5.0" layoutY="131.0" mnemonicParsing="false" onAction="#addinfluencerButton" prefHeight="25.0" prefWidth="265.0" text="Add Influencer" />
+      <Button layoutX="311.0" layoutY="131.0" mnemonicParsing="false" onAction="#showAllinfluencer" prefHeight="25.0" prefWidth="250.0" text="Show All Influencer" />
+      <Button layoutX="15.0" layoutY="11.0" mnemonicParsing="false" onAction="#backButton" prefHeight="25.0" prefWidth="117.0" text="Back" />
+      <TableView fx:id="tableview" layoutY="186.0" prefHeight="210.0" prefWidth="602.0">
+        <columns>
+          <TableColumn fx:id="nameColumn" prefWidth="140.6666818857193" text="Name" />
+          <TableColumn fx:id="mobileNumberColumn" prefWidth="179.99998474121094" text="Mobile Number" />
+            <TableColumn fx:id="addressColumn" prefWidth="123.3333740234375" text="Address" />
+            <TableColumn fx:id="platfromColumn" prefWidth="155.33328247070312" text="Platform" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
